@@ -1,0 +1,89 @@
+{
+  "projects": [
+    {
+      "id": "demo-project-001",
+      "name": "Office Renovation",
+      "client": "Acme Corp",
+      "createdAt": "2026-04-01T00:00:00.000Z",
+      "phases": [
+        {
+          "name": "Planning",
+          "status": "completed",
+          "date": "2026-04-01"
+        },
+        {
+          "name": "Procurement",
+          "status": "completed",
+          "date": "2026-04-10"
+        },
+        {
+          "name": "Construction",
+          "status": "in-progress",
+          "date": "2026-04-20"
+        },
+        {
+          "name": "Finishing",
+          "status": "pending",
+          "date": "2026-05-10"
+        },
+        {
+          "name": "Handover",
+          "status": "pending",
+          "date": "2026-05-20"
+        }
+      ],
+      "materials": [
+        {
+          "name": "Drywall Panels",
+          "quantity": "80",
+          "unit": "pcs",
+          "unitCost": "12.50",
+          "status": "delivered",
+          "files": []
+        },
+        {
+          "name": "Floor Tiles",
+          "quantity": "200",
+          "unit": "m²",
+          "unitCost": "18.00",
+          "status": "ordered",
+          "files": []
+        },
+        {
+          "name": "Paint (White)",
+          "quantity": "40",
+          "unit": "L",
+          "unitCost": "8.00",
+          "status": "pending",
+          "files": []
+        }
+      ],
+      "services": [
+        {
+          "name": "Electrical Installation",
+          "provider": "Volt Solutions",
+          "value": "4500",
+          "status": "negotiated",
+          "notes": "Includes panel upgrade",
+          "files": []
+        },
+        {
+          "name": "HVAC",
+          "provider": "CoolAir Ltd",
+          "value": "3200",
+          "status": "pending",
+          "notes": "",
+          "files": []
+        },
+        {
+          "name": "Interior Design",
+          "provider": "Studio X",
+          "value": "2800",
+          "status": "completed",
+          "notes": "Delivered floor plan",
+          "files": []
+        }
+      ]
+    }
+  ]
+}

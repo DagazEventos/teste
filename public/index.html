@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="page-title">Painel do Projeto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="view-mode">
+
+  <main id="main">
+
+    <!-- Header -->
+    <div id="dashboard-header">
+      <div class="project-title-row">
+        <div>
+          <h1 id="project-name" spellcheck="false"></h1>
+          <p id="project-client" spellcheck="false" data-placeholder="Client name…"></p>
+        </div>
+        <img src="https://dagazeventos.tur.br/logo_dagaz.svg" alt="Dagaz" id="dagaz-logo" />
+      </div>
+    </div>
+
+    <!-- Phases (fixed special section) -->
+    <div class="section-block" id="phases-block">
+      <div class="section-heading">
+        <div class="section-icon">📋</div>
+        <h2>Fases do Projeto</h2>
+        <button class="btn-add edit-only" data-target="phases">+ Adicionar Fase</button>
+      </div>
+      <div id="phases-timeline"></div>
+    </div>
+
+    <!-- Dynamic sections -->
+    <div id="sections-container"></div>
+
+    <!-- Add section -->
+    <button id="btn-add-section" class="add-section-btn edit-only">+ Adicionar Seção</button>
+
+  </main>
+
+  <!-- Bottom actions -->
+  <div id="bottom-actions">
+    <button id="btn-save" class="btn-primary edit-only">Salvar</button>
+    <button id="edit-toggle" title="Editar projeto">✏</button>
+  </div>
+
+  <!-- Hidden file input -->
+  <input type="file" id="item-file-input" multiple style="display:none" />
+
+  <!-- Modal -->
+  <div id="modal-overlay" class="hidden">
+    <div id="modal">
+      <div class="modal-header">
+        <h3 id="modal-title"></h3>
+        <button id="modal-close-x">✕</button>
+      </div>
+      <div id="modal-body"></div>
+      <div class="modal-actions">
+        <button id="modal-cancel">Cancelar</button>
+        <button id="modal-confirm" class="btn-primary">Confirmar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="hidden">
+    <button id="lightbox-close">✕</button>
+    <img id="lightbox-img" src="" alt="" />
+  </div>
+
+  <!-- Toast -->
+  <div id="toast"></div>
+
+  <!-- Footer -->
+  <footer id="page-footer">
+    <img src="https://dagazeventos.tur.br/runa.svg" alt="Runa Dagaz" id="runa-logo" />
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
